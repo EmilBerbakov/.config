@@ -288,7 +288,7 @@ keybindings:
 
   # Re-evaluate configuration file.
   - commands: ["wm-reload-config"]
-    bindings: ["alt+shift+r"]
+    bindings: ["ctrl+alt+shift+r"]
 
   # Redraw all windows.
   - commands: ["wm-redraw"]
@@ -303,6 +303,7 @@ keybindings:
   # Open YouTube
   - commands:
       [
+        "focus --workspace 2",
         "shell-exec --hide-window cmd /c start chrome --new-window https://youtube.com",
       ]
     bindings: ["alt+y"]
